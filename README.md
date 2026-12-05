@@ -26,25 +26,13 @@ Estudante de **Desenvolvimento de Sistemas** no **SENAI** e **Informática para 
 
 ### 🛠️ Stack Tecnológica
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <strong>Back-end & Dados</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=python,nodejs,express,sqlite,streamlit" alt="Back-end Icons" /><br><br>
-      <sub>Python • Streamlit • Node.js • Express • Express Validator • SQLite</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>Front-end & UI/UX</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,figma" alt="Front-end Icons" /><br><br>
-      <sub>HTML5 • CSS3 • Responsividade • Prototipação no Figma</sub>
-    </td>
-    <td align="center" width="33%">
-      <strong>Infra & Ferramentas</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=docker,linux,git" alt="Infra Icons" /><br><br>
-      <sub>Docker • Linux • Git & GitHub • Redes & VMs</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express,sqlite,streamlit,html,css,figma,docker,linux,git&perline=6" alt="Stack Tecnológica" />
+</p>
+
+* **Back-end & Dados:** Python • Streamlit • Node.js • Express • Express Validator • SQLite
+* **Front-end & UI/UX:** HTML5 • CSS3 • Responsividade • Prototipação no Figma
+* **Infra & Ferramentas:** Docker • Linux • Git & GitHub • Redes & VMs
 
 ---
 
@@ -60,7 +48,7 @@ Estudante de **Desenvolvimento de Sistemas** no **SENAI** e **Informática para 
 ### 📈 Atividade & Estatísticas
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=LuizMaycleiton&theme=dark&background=0d1117&border=059669&stroke=059669&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=10b981&sideLabels=10b981&dates=c9d1d9" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=LuizMaycleiton&theme=dark&background=0d1117&border=059669&stroke=059669&ring=10b981&fire=10b981&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=10b981&sideLabels=10b981&dates=c9d1d9" width="480" alt="GitHub Streak" />
 </p>
 
 <p align="center">
